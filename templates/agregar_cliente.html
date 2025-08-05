@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Registrar Cliente</h2>
+<form method="post">
+  <input name="cedula" class="form-control mb-2" placeholder="Cédula" required>
+  <input name="nombre" class="form-control mb-2" placeholder="Nombre" required>
+  <input name="direccion" class="form-control mb-2" placeholder="Dirección" required>
+  <input name="telefono" class="form-control mb-2" placeholder="Teléfono" required>
+  <input name="correo" class="form-control mb-2" placeholder="Correo" required>
+  <button class="btn btn-success">Guardar</button>
+</form>
+{% endblock %}

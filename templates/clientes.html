@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block content %}
+
+
+<a href="{{ url_for('agregar_cliente') }}" class="btn btn-success mb-3">Nuevo Cliente</a>
+<table class="table table-bordered">
+  <tr><th>Cédula</th><th>Nombre</th><th>Dirección</th><th>Teléfono</th><th>Correo</th></tr>
+  {% for c in clientes %}
+  <tr>
+    <td>{{ c.cedula }}</td>
+    <td>{{ c.nombre }}</td>
+    <td>{{ c.direccion }}</td>
+    <td>{{ c.telefono }}</td>
+    <td>{{ c.correo }}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock %}

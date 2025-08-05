@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+
+
+<a href="{{ url_for('nueva_adopcion') }}" class="btn btn-secondary mb-3">Registrar Adopción</a>
+<table class="table table-bordered">
+  <tr><th>Cliente</th><th>Mascota</th><th>Fecha</th></tr>
+  {% for a in adopciones %}
+  <tr>
+    <td>{{ a.cliente }}</td>
+    <td>{{ a.mascota }}</td>
+    <td>{{ a.fecha }}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock %}

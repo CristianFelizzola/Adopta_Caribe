@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Editar Mascota</h2>
+<form method="post" enctype="multipart/form-data">
+  <input name="nombre" value="{{ mascota.nombre }}" class="form-control mb-2" placeholder="Nombre" required>
+
+  <!-- Tipo de animal -->
+  <input name="tipo" value="{{ mascota.tipo }}" class="form-control mb-2" placeholder="Tipo (Perro, Gato...)" required>
+
+  <!-- Edad y unidad -->
+  <div class="row mb-2">
+    <div class="col">
+      <input name="edad" type="number" value="{{ mascota.edad }}" class="form-control" placeholder="Edad" required>
+    </div>
+    <div class="col">
+      <select name="unidad" class="form-control" required>
+        <option value="Años" {% if mascota.unidad_edad == 'Años' %}selected{% endif %}>Años</option>
+        <option value="Meses" {% if mascota.unidad_edad == 'Meses' %}selected{% endif %}>Meses</option>
+      </select>
+    </div>
+  </div>
+
+  <input name="color" value="{{ mascota.color }}" class="form-control mb-2" placeholder="Color" required>
+  <input name="raza" value="{{ mascota.raza }}" class="form-control mb-2" placeholder="Raza" required>
+
+  <!-- Foto: se puede reemplazar -->
+  <label class="form-label">Cambiar foto (opcional)</label>
+  <input name="foto" type="file" class="form-control mb-3">
+
+  <button class="btn btn-primary">Actualizar</button>
+</form>
+{% endblock %}

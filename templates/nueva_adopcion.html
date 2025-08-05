@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Registrar Adopción</h2>
+<form method="post">
+  <select name="cliente_id" class="form-control mb-2" required>
+    <option value="">Seleccione Cliente</option>
+    {% for c in clientes %}
+    <option value="{{ c.id }}">{{ c.nombre }}</option>
+    {% endfor %}
+  </select>
+
+  <select name="mascota_id" class="form-control mb-2" required>
+    <option value="">Seleccione Mascota</option>
+    {% for m in mascotas %}
+    <option value="{{ m.id }}">{{ m.nombre }}</option>
+    {% endfor %}
+  </select>
+
+  <button class="btn btn-success">Registrar</button>
+</form>
+{% endblock %}

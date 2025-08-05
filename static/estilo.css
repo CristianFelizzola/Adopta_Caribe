@@ -1,0 +1,28 @@
+body {
+  background-color: #f5f5f5;
+  font-family: 'Segoe UI', sans-serif;
+    background-image: url("static/fotos/fondo.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    min-height: 100vh;
+}
+
+
+
+h1 {
+  color: #005c99;
+}
+
+.card {
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+  border-radius: 10px;
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+

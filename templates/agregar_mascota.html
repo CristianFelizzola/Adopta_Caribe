@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Registrar Mascota</h2>
+<form method="post" enctype="multipart/form-data">
+  <input name="nombre" class="form-control mb-2" placeholder="Nombre" required>
+
+  <!-- Tipo de animal -->
+  <input name="tipo" class="form-control mb-2" placeholder="Tipo (Perro, Gato...)" required>
+
+  <!-- Edad y unidad -->
+  <div class="row mb-2">
+    <div class="col">
+      <input name="edad" type="number" class="form-control" placeholder="Edad" required>
+    </div>
+    <div class="col">
+      <select name="unidad" class="form-control" required>
+        <option value="Años">Años</option>
+        <option value="Meses">Meses</option>
+      </select>
+    </div>
+  </div>
+
+  <input name="color" class="form-control mb-2" placeholder="Color" required>
+  <input name="raza" class="form-control mb-2" placeholder="Raza" required>
+  <input name="foto" type="file" class="form-control mb-2" required>
+  <button class="btn btn-success">Guardar</button>
+</form>
+{% endblock %}
